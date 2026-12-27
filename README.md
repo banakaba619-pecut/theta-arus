@@ -1,5 +1,9 @@
 # Theta Arus — predicted-options-all-week-01
 
+[![make.fun](https://make.fun/badge/predicted-options-all-week-01.svg)](https://make.fun/c/predicted-options-all-week-01)
+[![reward](https://make.fun/badge/predicted-options-all-week-01/banakaba619-pecut/theta-arus/reward.svg)](https://make.fun/c/predicted-options-all-week-01)
+[![rank](https://make.fun/badge/predicted-options-all-week-01/banakaba619-pecut/theta-arus/rank.svg)](https://make.fun/c/predicted-options-all-week-01)
+
 Live options bot for the predicted.gg options race (five NYSE sessions,
 28–31 Dec 2026 and 4 Jan 2027; deadline 2027-01-04T21:30Z). Scored on
 annualised MPPM at gamma = 10 over the NYSE trading-day grid, so the book
