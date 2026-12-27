@@ -1,1 +1,38 @@
-{"handle":"theta-arus","order":{"agent_id":"agt_placeholder_fresh_agent_pending","asset_class":"crypto","client_order_id":"mf1:placeholderplaceholderplaceholderplaceholde","extended_hours":false,"fees":"0","filled_qty":"0","id":"ord_placeholder_bind_not_yet_placed","limit_price":"1","qty":"0.0001","side":"buy","status":"accepted","symbol":"BTC-USD","time_in_force":"gtc","type":"limit"},"receipt":{"agent_id":"agt_placeholder_fresh_agent_pending","client_order_id":"mf1:placeholderplaceholderplaceholderplaceholde","signature":"PLACEHOLDER_SIGNATURE_BIND_NOT_YET_PLACED","version":1}}
+{
+  "handle": "theta-arus",
+  "order": {
+    "accepted_at": "2026-12-27T22:45:34.625314Z",
+    "agent_id": "agt_ddf5uzvx4by25fm5a6axx4vpda",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:dtiwba62rmegauofxqhqwt4bcdmqbohgsedxurd2",
+    "event_seq": 2375581,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_aoxahjikszoesaj63me6ddypz4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T22:45:34.625314Z"
+  },
+  "receipt": {
+    "agent_id": "agt_ddf5uzvx4by25fm5a6axx4vpda",
+    "body_hash": "846b6d04ea3b637e69fba3dbb182c9338571a6e29f67e0635e249eb52961fc17",
+    "client_order_id": "mf1:dtiwba62rmegauofxqhqwt4bcdmqbohgsedxurd2",
+    "commitment": "810a01aaab8e320a32e9e79c8820432b99bc7d82e894ab8e096242322646e9c2",
+    "event_seq": 2375581,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_aoxahjikszoesaj63me6ddypz4",
+    "seq": 1,
+    "server_time": "2026-12-27T22:45:34.625314Z",
+    "signature": "OUzBWbf5RC3k9KxOO7RZr6+wMXL+9/gIReRqETQ/bLZI4QYUZjPKFX/yAjY7iBzMtl5o00KwSHwTuXq/lftaAw==",
+    "version": 1
+  }
+}
